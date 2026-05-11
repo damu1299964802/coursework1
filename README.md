@@ -100,4 +100,4 @@ The tests cover:
 
 ## GenAI Declaration Note
 
-This project was developed with assistance from OpenAI Codex/ChatGPT. For the video demonstration, critically discuss where AI helped, where its suggestions needed checking or adjustment, and how you verified that you understand the code.
+This project was developed with assistance from OpenAI Codex/ChatGPT. The full AI usage process, including how AI supported development, where its suggestions were checked or adjusted, and how the final code was verified, is demonstrated and critically discussed in the required coursework video.
