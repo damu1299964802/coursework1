@@ -72,6 +72,12 @@ python -m src.main find good friends
 
 The `build` command crawls the website and saves the compiled index to `data/index.json`. Because of the required politeness window, a full build takes about one minute.
 
+If your local Python/SSL setup prints an HTTPS warning, the crawler will retry over HTTP automatically. You can also start directly with the HTTP endpoint:
+
+```bash
+python -m src.main --base-url http://quotes.toscrape.com/ build
+```
+
 ## Testing
 
 Run the test suite with:

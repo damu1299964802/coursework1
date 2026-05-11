@@ -89,7 +89,7 @@ class Crawler:
             fallback_url = self._http_fallback(url)
             if fallback_url is None:
                 raise
-            print(f"Warning: HTTPS request failed for {url}; retrying as {fallback_url}: {exc}")
+            print(f"Warning: HTTPS failed for {url}; retrying over HTTP.")
             return self._request(fallback_url)
 
     def _request(self, url: str) -> str:
